@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType
+        id="ambulanceType"
+        vClass="emergency"
+        guiShape="emergency"
+        accel="2.6"
+        decel="4.5"
+        maxSpeed="16.67"
+        length="7.0"
+        width="2.4"
+        color="1,1,1"
+    >
+        <param key="has.bluelight.device" value="true"/>
+    </vType>
+
+    <route
+        id="ambulanceRoute"
+        edges="e0 e1 e2"
+    />
+
+    <vehicle
+        id="AMB-01"
+        type="ambulanceType"
+        route="ambulanceRoute"
+        depart="0"
+        departLane="0"
+        departSpeed="10"
+    />
+</routes>

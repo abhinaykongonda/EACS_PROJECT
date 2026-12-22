@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "EACS Police",
+    "slug": "eacs-police-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

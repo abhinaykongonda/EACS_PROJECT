@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="../network/warangal.net.xml" />
+    <route-files value="../routes/ambulance.rou.xml" />
+  </input>
+  <gui_only>
+    <gui-settings-file value="ambulance.view.xml" />
+  </gui_only>
+  <time>
+    <begin value="0" />
+    <end value="900" />
+    <step-length value="0.5" />
+  </time>
+  <processing>
+    <time-to-teleport value="-1" />
+  </processing>
+</configuration>

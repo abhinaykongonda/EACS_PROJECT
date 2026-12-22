@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewsettings>
+  <scheme name="real world" />
+  <delay value="100" />
+  <viewport zoom="160" x="3594.5" y="0" />
+  <vehicles vehicle_minSize="3" vehicle_exaggeration="4" vehicle_constantSize="1"
+            vehicleName_show="1" vehicleName_size="18" vehicleName_color="255,255,255" />
+</viewsettings>

@@ -1,0 +1,28 @@
+{
+  "name": "eacs-backend",
+  "version": "1.0.0",
+  "description": "EACS Backend - AI-Driven Emergency Traffic Signal Preemption System",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seed.js",
+    "db:create": "node -e \"require('./src/config/db').createDatabase().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)})\"",
+    "db:init": "node -e \"require('./src/config/db').initSchema().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1)})\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.0",
+    "socket.io": "^4.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

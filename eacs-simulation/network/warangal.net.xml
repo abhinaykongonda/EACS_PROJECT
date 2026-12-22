@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-15T13:15:43.420677+05:30 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="C:\Users\ragha\Desktop\eacs-capstone\eacs-simulation\network\nodes.nod.xml"/>
+        <edge-files value="C:\Users\ragha\Desktop\eacs-capstone\eacs-simulation\network\edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\ragha\Desktop\eacs-capstone\eacs-simulation\network\warangal.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.green.time value="22"/>
+        <tls.yellow.time value="3"/>
+        <tls.default-type value="static"/>
+    </tls_building>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,300.00" convBoundary="0.00,0.00,7189.00,600.00" origBoundary="0.00,-300.00,7189.00,300.00" projParameter="!"/>
+
+    <edge id=":KUC_0" function="internal">
+        <lane id=":KUC_0_0" index="0" speed="10.00" length="14.40" shape="1498.40,304.00 1498.40,289.60"/>
+    </edge>
+    <edge id=":KUC_1" function="internal">
+        <lane id=":KUC_1_0" index="0" speed="7.33" length="2.51" shape="1498.40,304.00 1498.95,301.55"/>
+    </edge>
+    <edge id=":KUC_2" function="internal">
+        <lane id=":KUC_2_0" index="0" speed="3.65" length="1.44" shape="1498.40,304.00 1499.20,302.80"/>
+    </edge>
+    <edge id=":KUC_10" function="internal">
+        <lane id=":KUC_10_0" index="0" speed="7.33" length="9.21" shape="1498.95,301.55 1500.60,299.80 1503.35,298.75 1507.20,298.40"/>
+    </edge>
+    <edge id=":KUC_11" function="internal">
+        <lane id=":KUC_11_0" index="0" speed="3.65" length="3.23" shape="1499.20,302.80 1500.00,302.40 1500.80,302.80 1501.60,304.00"/>
+    </edge>
+    <edge id=":KUC_3" function="internal">
+        <lane id=":KUC_3_0" index="0" speed="6.51" length="9.03" shape="1501.60,289.60 1501.95,292.05 1503.00,293.80 1504.75,294.85 1507.20,295.20"/>
+    </edge>
+    <edge id=":KUC_4" function="internal">
+        <lane id=":KUC_4_0" index="0" speed="10.00" length="14.40" shape="1501.60,289.60 1501.60,304.00"/>
+    </edge>
+    <edge id=":KUC_5" function="internal">
+        <lane id=":KUC_5_0" index="0" speed="3.65" length="1.44" shape="1501.60,289.60 1500.80,290.80"/>
+    </edge>
+    <edge id=":KUC_12" function="internal">
+        <lane id=":KUC_12_0" index="0" speed="3.65" length="3.23" shape="1500.80,290.80 1500.00,291.20 1499.20,290.80 1498.40,289.60"/>
+    </edge>
+    <edge id=":KUC_6" function="internal">
+        <lane id=":KUC_6_0" index="0" speed="6.51" length="9.03" shape="1492.80,295.20 1495.25,294.85 1497.00,293.80 1498.05,292.05 1498.40,289.60"/>
+    </edge>
+    <edge id=":KUC_7" function="internal">
+        <lane id=":KUC_7_0" index="0" speed="16.67" length="14.40" shape="1492.80,295.20 1507.20,295.20"/>
+        <lane id=":KUC_7_1" index="1" speed="16.67" length="14.40" shape="1492.80,298.40 1507.20,298.40"/>
+    </edge>
+    <edge id=":KUC_9" function="internal">
+        <lane id=":KUC_9_0" index="0" speed="7.33" length="11.73" shape="1492.80,298.40 1496.65,298.75 1499.40,299.80 1501.05,301.55 1501.60,304.00"/>
+    </edge>
+    <edge id=":KUC_N_0" function="internal">
+        <lane id=":KUC_N_0_0" index="0" speed="3.65" length="4.67" shape="1501.60,600.00 1500.80,601.20 1500.00,601.60 1499.20,601.20 1498.40,600.00"/>
+    </edge>
+    <edge id=":KUC_S_0" function="internal">
+        <lane id=":KUC_S_0_0" index="0" speed="3.65" length="4.67" shape="1498.40,0.00 1499.20,-1.20 1500.00,-1.60 1500.80,-1.20 1501.60,0.00"/>
+    </edge>
+    <edge id=":MGM_0" function="internal">
+        <lane id=":MGM_0_0" index="0" speed="10.00" length="14.40" shape="6823.40,304.00 6823.40,289.60"/>
+    </edge>
+    <edge id=":MGM_1" function="internal">
+        <lane id=":MGM_1_0" index="0" speed="7.33" length="2.51" shape="6823.40,304.00 6823.95,301.55"/>
+    </edge>
+    <edge id=":MGM_2" function="internal">
+        <lane id=":MGM_2_0" index="0" speed="3.65" length="1.44" shape="6823.40,304.00 6824.20,302.80"/>
+    </edge>
+    <edge id=":MGM_10" function="internal">
+        <lane id=":MGM_10_0" index="0" speed="7.33" length="9.21" shape="6823.95,301.55 6825.60,299.80 6828.35,298.75 6832.20,298.40"/>
+    </edge>
+    <edge id=":MGM_11" function="internal">
+        <lane id=":MGM_11_0" index="0" speed="3.65" length="3.23" shape="6824.20,302.80 6825.00,302.40 6825.80,302.80 6826.60,304.00"/>
+    </edge>
+    <edge id=":MGM_3" function="internal">
+        <lane id=":MGM_3_0" index="0" speed="6.51" length="9.03" shape="6826.60,289.60 6826.95,292.05 6828.00,293.80 6829.75,294.85 6832.20,295.20"/>
+    </edge>
+    <edge id=":MGM_4" function="internal">
+        <lane id=":MGM_4_0" index="0" speed="10.00" length="14.40" shape="6826.60,289.60 6826.60,304.00"/>
+    </edge>
+    <edge id=":MGM_5" function="internal">
+        <lane id=":MGM_5_0" index="0" speed="3.65" length="1.44" shape="6826.60,289.60 6825.80,290.80"/>
+    </edge>
+    <edge id=":MGM_12" function="internal">
+        <lane id=":MGM_12_0" index="0" speed="3.65" length="3.23" shape="6825.80,290.80 6825.00,291.20 6824.20,290.80 6823.40,289.60"/>
+    </edge>
+    <edge id=":MGM_6" function="internal">
+        <lane id=":MGM_6_0" index="0" speed="6.51" length="9.03" shape="6817.80,295.20 6820.25,294.85 6822.00,293.80 6823.05,292.05 6823.40,289.60"/>
+    </edge>
+    <edge id=":MGM_7" function="internal">
+        <lane id=":MGM_7_0" index="0" speed="16.67" length="14.40" shape="6817.80,295.20 6832.20,295.20"/>
+        <lane id=":MGM_7_1" index="1" speed="16.67" length="14.40" shape="6817.80,298.40 6832.20,298.40"/>
+    </edge>
+    <edge id=":MGM_9" function="internal">
+        <lane id=":MGM_9_0" index="0" speed="7.33" length="11.73" shape="6817.80,298.40 6821.65,298.75 6824.40,299.80 6826.05,301.55 6826.60,304.00"/>
+    </edge>
+    <edge id=":MGM_N_0" function="internal">
+        <lane id=":MGM_N_0_0" index="0" speed="3.65" length="4.67" shape="6826.60,600.00 6825.80,601.20 6825.00,601.60 6824.20,601.20 6823.40,600.00"/>
+    </edge>
+    <edge id=":MGM_S_0" function="internal">
+        <lane id=":MGM_S_0_0" index="0" speed="3.65" length="4.67" shape="6823.40,0.00 6824.20,-1.20 6825.00,-1.60 6825.80,-1.20 6826.60,0.00"/>
+    </edge>
+    <edge id=":Mulugu_0" function="internal">
+        <lane id=":Mulugu_0_0" index="0" speed="10.00" length="14.40" shape="5728.40,304.00 5728.40,289.60"/>
+    </edge>
+    <edge id=":Mulugu_1" function="internal">
+        <lane id=":Mulugu_1_0" index="0" speed="7.33" length="2.51" shape="5728.40,304.00 5728.95,301.55"/>
+    </edge>
+    <edge id=":Mulugu_2" function="internal">
+        <lane id=":Mulugu_2_0" index="0" speed="3.65" length="1.44" shape="5728.40,304.00 5729.20,302.80"/>
+    </edge>
+    <edge id=":Mulugu_10" function="internal">
+        <lane id=":Mulugu_10_0" index="0" speed="7.33" length="9.21" shape="5728.95,301.55 5730.60,299.80 5733.35,298.75 5737.20,298.40"/>
+    </edge>
+    <edge id=":Mulugu_11" function="internal">
+        <lane id=":Mulugu_11_0" index="0" speed="3.65" length="3.23" shape="5729.20,302.80 5730.00,302.40 5730.80,302.80 5731.60,304.00"/>
+    </edge>
+    <edge id=":Mulugu_3" function="internal">
+        <lane id=":Mulugu_3_0" index="0" speed="6.51" length="9.03" shape="5731.60,289.60 5731.95,292.05 5733.00,293.80 5734.75,294.85 5737.20,295.20"/>
+    </edge>
+    <edge id=":Mulugu_4" function="internal">
+        <lane id=":Mulugu_4_0" index="0" speed="10.00" length="14.40" shape="5731.60,289.60 5731.60,304.00"/>
+    </edge>
+    <edge id=":Mulugu_5" function="internal">
+        <lane id=":Mulugu_5_0" index="0" speed="3.65" length="1.44" shape="5731.60,289.60 5730.80,290.80"/>
+    </edge>
+    <edge id=":Mulugu_12" function="internal">
+        <lane id=":Mulugu_12_0" index="0" speed="3.65" length="3.23" shape="5730.80,290.80 5730.00,291.20 5729.20,290.80 5728.40,289.60"/>
+    </edge>
+    <edge id=":Mulugu_6" function="internal">
+        <lane id=":Mulugu_6_0" index="0" speed="6.51" length="9.03" shape="5722.80,295.20 5725.25,294.85 5727.00,293.80 5728.05,292.05 5728.40,289.60"/>
+    </edge>
+    <edge id=":Mulugu_7" function="internal">
+        <lane id=":Mulugu_7_0" index="0" speed="16.67" length="14.40" shape="5722.80,295.20 5737.20,295.20"/>
+        <lane id=":Mulugu_7_1" index="1" speed="16.67" length="14.40" shape="5722.80,298.40 5737.20,298.40"/>
+    </edge>
+    <edge id=":Mulugu_9" function="internal">
+        <lane id=":Mulugu_9_0" index="0" speed="7.33" length="11.73" shape="5722.80,298.40 5726.65,298.75 5729.40,299.80 5731.05,301.55 5731.60,304.00"/>
+    </edge>
+    <edge id=":Mulugu_N_0" function="internal">
+        <lane id=":Mulugu_N_0_0" index="0" speed="3.65" length="4.67" shape="5731.60,600.00 5730.80,601.20 5730.00,601.60 5729.20,601.20 5728.40,600.00"/>
+    </edge>
+    <edge id=":Mulugu_S_0" function="internal">
+        <lane id=":Mulugu_S_0_0" index="0" speed="3.65" length="4.67" shape="5728.40,0.00 5729.20,-1.20 5730.00,-1.60 5730.80,-1.20 5731.60,0.00"/>
+    </edge>
+
+    <edge id="e0" from="start" to="KUC" priority="3">
+        <lane id="e0_0" index="0" speed="16.67" length="1492.80" shape="0.00,295.20 1492.80,295.20"/>
+        <lane id="e0_1" index="1" speed="16.67" length="1492.80" shape="0.00,298.40 1492.80,298.40"/>
+    </edge>
+    <edge id="e1" from="KUC" to="Mulugu" priority="3">
+        <lane id="e1_0" index="0" speed="16.67" length="4215.60" shape="1507.20,295.20 5722.80,295.20"/>
+        <lane id="e1_1" index="1" speed="16.67" length="4215.60" shape="1507.20,298.40 5722.80,298.40"/>
+    </edge>
+    <edge id="e2" from="Mulugu" to="MGM" priority="3">
+        <lane id="e2_0" index="0" speed="16.67" length="1080.60" shape="5737.20,295.20 6817.80,295.20"/>
+        <lane id="e2_1" index="1" speed="16.67" length="1080.60" shape="5737.20,298.40 6817.80,298.40"/>
+    </edge>
+    <edge id="e3" from="MGM" to="hospital" priority="3">
+        <lane id="e3_0" index="0" speed="16.67" length="356.80" shape="6832.20,295.20 7189.00,295.20"/>
+        <lane id="e3_1" index="1" speed="16.67" length="356.80" shape="6832.20,298.40 7189.00,298.40"/>
+    </edge>
+    <edge id="kuc_n_in" from="KUC_N" to="KUC" priority="1">
+        <lane id="kuc_n_in_0" index="0" speed="10.00" length="296.00" shape="1498.40,600.00 1498.40,304.00"/>
+    </edge>
+    <edge id="kuc_n_out" from="KUC" to="KUC_N" priority="1">
+        <lane id="kuc_n_out_0" index="0" speed="10.00" length="296.00" shape="1501.60,304.00 1501.60,600.00"/>
+    </edge>
+    <edge id="kuc_s_in" from="KUC_S" to="KUC" priority="1">
+        <lane id="kuc_s_in_0" index="0" speed="10.00" length="289.60" shape="1501.60,0.00 1501.60,289.60"/>
+    </edge>
+    <edge id="kuc_s_out" from="KUC" to="KUC_S" priority="1">
+        <lane id="kuc_s_out_0" index="0" speed="10.00" length="289.60" shape="1498.40,289.60 1498.40,0.00"/>
+    </edge>
+    <edge id="mgm_n_in" from="MGM_N" to="MGM" priority="1">
+        <lane id="mgm_n_in_0" index="0" speed="10.00" length="296.00" shape="6823.40,600.00 6823.40,304.00"/>
+    </edge>
+    <edge id="mgm_n_out" from="MGM" to="MGM_N" priority="1">
+        <lane id="mgm_n_out_0" index="0" speed="10.00" length="296.00" shape="6826.60,304.00 6826.60,600.00"/>
+    </edge>
+    <edge id="mgm_s_in" from="MGM_S" to="MGM" priority="1">
+        <lane id="mgm_s_in_0" index="0" speed="10.00" length="289.60" shape="6826.60,0.00 6826.60,289.60"/>
+    </edge>
+    <edge id="mgm_s_out" from="MGM" to="MGM_S" priority="1">
+        <lane id="mgm_s_out_0" index="0" speed="10.00" length="289.60" shape="6823.40,289.60 6823.40,0.00"/>
+    </edge>
+    <edge id="mulugu_n_in" from="Mulugu_N" to="Mulugu" priority="1">
+        <lane id="mulugu_n_in_0" index="0" speed="10.00" length="296.00" shape="5728.40,600.00 5728.40,304.00"/>
+    </edge>
+    <edge id="mulugu_n_out" from="Mulugu" to="Mulugu_N" priority="1">
+        <lane id="mulugu_n_out_0" index="0" speed="10.00" length="296.00" shape="5731.60,304.00 5731.60,600.00"/>
+    </edge>
+    <edge id="mulugu_s_in" from="Mulugu_S" to="Mulugu" priority="1">
+        <lane id="mulugu_s_in_0" index="0" speed="10.00" length="289.60" shape="5731.60,0.00 5731.60,289.60"/>
+    </edge>
+    <edge id="mulugu_s_out" from="Mulugu" to="Mulugu_S" priority="1">
+        <lane id="mulugu_s_out_0" index="0" speed="10.00" length="289.60" shape="5728.40,289.60 5728.40,0.00"/>
+    </edge>
+
+    <tlLogic id="KUC" type="static" programID="0" offset="0">
+        <phase duration="22" state="GggGGgrrrr"/>
+        <phase duration="3"  state="yyyyyyrrrr"/>
+        <phase duration="22" state="rrrrrrGGGG"/>
+        <phase duration="3"  state="rrrrrryyyy"/>
+    </tlLogic>
+    <tlLogic id="MGM" type="static" programID="0" offset="0">
+        <phase duration="22" state="GggGGgrrrr"/>
+        <phase duration="3"  state="yyyyyyrrrr"/>
+        <phase duration="22" state="rrrrrrGGGG"/>
+        <phase duration="3"  state="rrrrrryyyy"/>
+    </tlLogic>
+    <tlLogic id="Mulugu" type="static" programID="0" offset="0">
+        <phase duration="22" state="GggGGgrrrr"/>
+        <phase duration="3"  state="yyyyyyrrrr"/>
+        <phase duration="22" state="rrrrrrGGGG"/>
+        <phase duration="3"  state="rrrrrryyyy"/>
+    </tlLogic>
+
+    <junction id="KUC" type="traffic_light" x="1500.00" y="300.00" incLanes="kuc_n_in_0 kuc_s_in_0 e0_0 e0_1" intLanes=":KUC_0_0 :KUC_10_0 :KUC_11_0 :KUC_3_0 :KUC_4_0 :KUC_12_0 :KUC_6_0 :KUC_7_0 :KUC_7_1 :KUC_9_0" shape="1496.80,304.00 1503.20,304.00 1503.64,301.78 1504.20,301.00 1504.98,300.44 1505.98,300.11 1507.20,300.00 1507.20,293.60 1504.98,293.16 1504.20,292.60 1503.64,291.82 1503.31,290.82 1503.20,289.60 1496.80,289.60 1496.36,291.82 1495.80,292.60 1495.02,293.16 1494.02,293.49 1492.80,293.60 1492.80,300.00 1495.02,300.44 1495.80,301.00 1496.36,301.78 1496.69,302.78" name="KUC Cross Junction">
+        <request index="0" response="1111000000" foes="1111100000" cont="0"/>
+        <request index="1" response="1110010000" foes="1110010000" cont="1"/>
+        <request index="2" response="1000010000" foes="1000010000" cont="1"/>
+        <request index="3" response="0110000000" foes="0110000000" cont="0"/>
+        <request index="4" response="1110000000" foes="1110000110" cont="0"/>
+        <request index="5" response="0001000001" foes="0001000001" cont="1"/>
+        <request index="6" response="0000000000" foes="0000100001" cont="0"/>
+        <request index="7" response="0000000000" foes="0000011011" cont="0"/>
+        <request index="8" response="0000000010" foes="0000011011" cont="0"/>
+        <request index="9" response="0000000010" foes="0000010111" cont="0"/>
+    </junction>
+    <junction id="KUC_N" type="priority" x="1500.00" y="600.00" incLanes="kuc_n_out_0" intLanes=":KUC_N_0_0" shape="1500.00,600.00 1503.20,600.00 1500.00,600.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="KUC_S" type="priority" x="1500.00" y="0.00" incLanes="kuc_s_out_0" intLanes=":KUC_S_0_0" shape="1500.00,0.00 1496.80,0.00 1500.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="MGM" type="traffic_light" x="6825.00" y="300.00" incLanes="mgm_n_in_0 mgm_s_in_0 e2_0 e2_1" intLanes=":MGM_0_0 :MGM_10_0 :MGM_11_0 :MGM_3_0 :MGM_4_0 :MGM_12_0 :MGM_6_0 :MGM_7_0 :MGM_7_1 :MGM_9_0" shape="6821.80,304.00 6828.20,304.00 6828.64,301.78 6829.20,301.00 6829.98,300.44 6830.98,300.11 6832.20,300.00 6832.20,293.60 6829.98,293.16 6829.20,292.60 6828.64,291.82 6828.31,290.82 6828.20,289.60 6821.80,289.60 6821.36,291.82 6820.80,292.60 6820.02,293.16 6819.02,293.49 6817.80,293.60 6817.80,300.00 6820.02,300.44 6820.80,301.00 6821.36,301.78 6821.69,302.78" name="MGM Circle">
+        <request index="0" response="1111000000" foes="1111100000" cont="0"/>
+        <request index="1" response="1110010000" foes="1110010000" cont="1"/>
+        <request index="2" response="1000010000" foes="1000010000" cont="1"/>
+        <request index="3" response="0110000000" foes="0110000000" cont="0"/>
+        <request index="4" response="1110000000" foes="1110000110" cont="0"/>
+        <request index="5" response="0001000001" foes="0001000001" cont="1"/>
+        <request index="6" response="0000000000" foes="0000100001" cont="0"/>
+        <request index="7" response="0000000000" foes="0000011011" cont="0"/>
+        <request index="8" response="0000000010" foes="0000011011" cont="0"/>
+        <request index="9" response="0000000010" foes="0000010111" cont="0"/>
+    </junction>
+    <junction id="MGM_N" type="priority" x="6825.00" y="600.00" incLanes="mgm_n_out_0" intLanes=":MGM_N_0_0" shape="6825.00,600.00 6828.20,600.00 6825.00,600.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="MGM_S" type="priority" x="6825.00" y="0.00" incLanes="mgm_s_out_0" intLanes=":MGM_S_0_0" shape="6825.00,0.00 6821.80,0.00 6825.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="Mulugu" type="traffic_light" x="5730.00" y="300.00" incLanes="mulugu_n_in_0 mulugu_s_in_0 e1_0 e1_1" intLanes=":Mulugu_0_0 :Mulugu_10_0 :Mulugu_11_0 :Mulugu_3_0 :Mulugu_4_0 :Mulugu_12_0 :Mulugu_6_0 :Mulugu_7_0 :Mulugu_7_1 :Mulugu_9_0" shape="5726.80,304.00 5733.20,304.00 5733.64,301.78 5734.20,301.00 5734.98,300.44 5735.98,300.11 5737.20,300.00 5737.20,293.60 5734.98,293.16 5734.20,292.60 5733.64,291.82 5733.31,290.82 5733.20,289.60 5726.80,289.60 5726.36,291.82 5725.80,292.60 5725.02,293.16 5724.02,293.49 5722.80,293.60 5722.80,300.00 5725.02,300.44 5725.80,301.00 5726.36,301.78 5726.69,302.78" name="Mulugu Road X Road">
+        <request index="0" response="1111000000" foes="1111100000" cont="0"/>
+        <request index="1" response="1110010000" foes="1110010000" cont="1"/>
+        <request index="2" response="1000010000" foes="1000010000" cont="1"/>
+        <request index="3" response="0110000000" foes="0110000000" cont="0"/>
+        <request index="4" response="1110000000" foes="1110000110" cont="0"/>
+        <request index="5" response="0001000001" foes="0001000001" cont="1"/>
+        <request index="6" response="0000000000" foes="0000100001" cont="0"/>
+        <request index="7" response="0000000000" foes="0000011011" cont="0"/>
+        <request index="8" response="0000000010" foes="0000011011" cont="0"/>
+        <request index="9" response="0000000010" foes="0000010111" cont="0"/>
+    </junction>
+    <junction id="Mulugu_N" type="priority" x="5730.00" y="600.00" incLanes="mulugu_n_out_0" intLanes=":Mulugu_N_0_0" shape="5730.00,600.00 5733.20,600.00 5730.00,600.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="Mulugu_S" type="priority" x="5730.00" y="0.00" incLanes="mulugu_s_out_0" intLanes=":Mulugu_S_0_0" shape="5730.00,0.00 5726.80,0.00 5730.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="hospital" type="dead_end" x="7189.00" y="300.00" incLanes="e3_0 e3_1" intLanes="" shape="7189.00,293.60 7189.00,300.00" name="MGM Government Hospital"/>
+    <junction id="start" type="dead_end" x="0.00" y="300.00" incLanes="" intLanes="" shape="0.00,300.00 0.00,293.60" name="Ambulance start"/>
+
+    <junction id=":KUC_10_0" type="internal" x="1498.95" y="301.55" incLanes=":KUC_1_0 kuc_s_in_0" intLanes=":KUC_3_0 :KUC_4_0 :KUC_7_0 :KUC_7_1 :KUC_9_0"/>
+    <junction id=":KUC_11_0" type="internal" x="1499.20" y="302.80" incLanes=":KUC_2_0 e0_1 kuc_s_in_0" intLanes=":KUC_4_0 :KUC_9_0"/>
+    <junction id=":KUC_12_0" type="internal" x="1500.80" y="290.80" incLanes=":KUC_5_0 e0_0 kuc_n_in_0" intLanes=":KUC_0_0 :KUC_6_0"/>
+    <junction id=":MGM_10_0" type="internal" x="6823.95" y="301.55" incLanes=":MGM_1_0 mgm_s_in_0" intLanes=":MGM_3_0 :MGM_4_0 :MGM_7_0 :MGM_7_1 :MGM_9_0"/>
+    <junction id=":MGM_11_0" type="internal" x="6824.20" y="302.80" incLanes=":MGM_2_0 e2_1 mgm_s_in_0" intLanes=":MGM_4_0 :MGM_9_0"/>
+    <junction id=":MGM_12_0" type="internal" x="6825.80" y="290.80" incLanes=":MGM_5_0 e2_0 mgm_n_in_0" intLanes=":MGM_0_0 :MGM_6_0"/>
+    <junction id=":Mulugu_10_0" type="internal" x="5728.95" y="301.55" incLanes=":Mulugu_1_0 mulugu_s_in_0" intLanes=":Mulugu_3_0 :Mulugu_4_0 :Mulugu_7_0 :Mulugu_7_1 :Mulugu_9_0"/>
+    <junction id=":Mulugu_11_0" type="internal" x="5729.20" y="302.80" incLanes=":Mulugu_2_0 e1_1 mulugu_s_in_0" intLanes=":Mulugu_4_0 :Mulugu_9_0"/>
+    <junction id=":Mulugu_12_0" type="internal" x="5730.80" y="290.80" incLanes=":Mulugu_5_0 e1_0 mulugu_n_in_0" intLanes=":Mulugu_0_0 :Mulugu_6_0"/>
+
+    <connection from="e0" to="kuc_s_out" fromLane="0" toLane="0" via=":KUC_6_0" tl="KUC" linkIndex="6" dir="r" state="O"/>
+    <connection from="e0" to="e1" fromLane="0" toLane="0" via=":KUC_7_0" tl="KUC" linkIndex="7" dir="s" state="O"/>
+    <connection from="e0" to="e1" fromLane="1" toLane="1" via=":KUC_7_1" tl="KUC" linkIndex="8" dir="s" state="O"/>
+    <connection from="e0" to="kuc_n_out" fromLane="1" toLane="0" via=":KUC_9_0" tl="KUC" linkIndex="9" dir="l" state="O"/>
+    <connection from="e1" to="mulugu_s_out" fromLane="0" toLane="0" via=":Mulugu_6_0" tl="Mulugu" linkIndex="6" dir="r" state="O"/>
+    <connection from="e1" to="e2" fromLane="0" toLane="0" via=":Mulugu_7_0" tl="Mulugu" linkIndex="7" dir="s" state="O"/>
+    <connection from="e1" to="e2" fromLane="1" toLane="1" via=":Mulugu_7_1" tl="Mulugu" linkIndex="8" dir="s" state="O"/>
+    <connection from="e1" to="mulugu_n_out" fromLane="1" toLane="0" via=":Mulugu_9_0" tl="Mulugu" linkIndex="9" dir="l" state="O"/>
+    <connection from="e2" to="mgm_s_out" fromLane="0" toLane="0" via=":MGM_6_0" tl="MGM" linkIndex="6" dir="r" state="O"/>
+    <connection from="e2" to="e3" fromLane="0" toLane="0" via=":MGM_7_0" tl="MGM" linkIndex="7" dir="s" state="O"/>
+    <connection from="e2" to="e3" fromLane="1" toLane="1" via=":MGM_7_1" tl="MGM" linkIndex="8" dir="s" state="O"/>
+    <connection from="e2" to="mgm_n_out" fromLane="1" toLane="0" via=":MGM_9_0" tl="MGM" linkIndex="9" dir="l" state="O"/>
+    <connection from="kuc_n_in" to="kuc_s_out" fromLane="0" toLane="0" via=":KUC_0_0" tl="KUC" linkIndex="0" dir="s" state="o"/>
+    <connection from="kuc_n_in" to="e1" fromLane="0" toLane="1" via=":KUC_1_0" tl="KUC" linkIndex="1" dir="l" state="o"/>
+    <connection from="kuc_n_in" to="kuc_n_out" fromLane="0" toLane="0" via=":KUC_2_0" tl="KUC" linkIndex="2" dir="t" state="o"/>
+    <connection from="kuc_n_out" to="kuc_n_in" fromLane="0" toLane="0" via=":KUC_N_0_0" dir="t" state="M"/>
+    <connection from="kuc_s_in" to="e1" fromLane="0" toLane="0" via=":KUC_3_0" tl="KUC" linkIndex="3" dir="r" state="o"/>
+    <connection from="kuc_s_in" to="kuc_n_out" fromLane="0" toLane="0" via=":KUC_4_0" tl="KUC" linkIndex="4" dir="s" state="o"/>
+    <connection from="kuc_s_in" to="kuc_s_out" fromLane="0" toLane="0" via=":KUC_5_0" tl="KUC" linkIndex="5" dir="t" state="o"/>
+    <connection from="kuc_s_out" to="kuc_s_in" fromLane="0" toLane="0" via=":KUC_S_0_0" dir="t" state="M"/>
+    <connection from="mgm_n_in" to="mgm_s_out" fromLane="0" toLane="0" via=":MGM_0_0" tl="MGM" linkIndex="0" dir="s" state="o"/>
+    <connection from="mgm_n_in" to="e3" fromLane="0" toLane="1" via=":MGM_1_0" tl="MGM" linkIndex="1" dir="l" state="o"/>
+    <connection from="mgm_n_in" to="mgm_n_out" fromLane="0" toLane="0" via=":MGM_2_0" tl="MGM" linkIndex="2" dir="t" state="o"/>
+    <connection from="mgm_n_out" to="mgm_n_in" fromLane="0" toLane="0" via=":MGM_N_0_0" dir="t" state="M"/>
+    <connection from="mgm_s_in" to="e3" fromLane="0" toLane="0" via=":MGM_3_0" tl="MGM" linkIndex="3" dir="r" state="o"/>
+    <connection from="mgm_s_in" to="mgm_n_out" fromLane="0" toLane="0" via=":MGM_4_0" tl="MGM" linkIndex="4" dir="s" state="o"/>
+    <connection from="mgm_s_in" to="mgm_s_out" fromLane="0" toLane="0" via=":MGM_5_0" tl="MGM" linkIndex="5" dir="t" state="o"/>
+    <connection from="mgm_s_out" to="mgm_s_in" fromLane="0" toLane="0" via=":MGM_S_0_0" dir="t" state="M"/>
+    <connection from="mulugu_n_in" to="mulugu_s_out" fromLane="0" toLane="0" via=":Mulugu_0_0" tl="Mulugu" linkIndex="0" dir="s" state="o"/>
+    <connection from="mulugu_n_in" to="e2" fromLane="0" toLane="1" via=":Mulugu_1_0" tl="Mulugu" linkIndex="1" dir="l" state="o"/>
+    <connection from="mulugu_n_in" to="mulugu_n_out" fromLane="0" toLane="0" via=":Mulugu_2_0" tl="Mulugu" linkIndex="2" dir="t" state="o"/>
+    <connection from="mulugu_n_out" to="mulugu_n_in" fromLane="0" toLane="0" via=":Mulugu_N_0_0" dir="t" state="M"/>
+    <connection from="mulugu_s_in" to="e2" fromLane="0" toLane="0" via=":Mulugu_3_0" tl="Mulugu" linkIndex="3" dir="r" state="o"/>
+    <connection from="mulugu_s_in" to="mulugu_n_out" fromLane="0" toLane="0" via=":Mulugu_4_0" tl="Mulugu" linkIndex="4" dir="s" state="o"/>
+    <connection from="mulugu_s_in" to="mulugu_s_out" fromLane="0" toLane="0" via=":Mulugu_5_0" tl="Mulugu" linkIndex="5" dir="t" state="o"/>
+    <connection from="mulugu_s_out" to="mulugu_s_in" fromLane="0" toLane="0" via=":Mulugu_S_0_0" dir="t" state="M"/>
+
+    <connection from=":KUC_0" to="kuc_s_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":KUC_1" to="e1" fromLane="0" toLane="1" via=":KUC_10_0" dir="l" state="m"/>
+    <connection from=":KUC_10" to="e1" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":KUC_2" to="kuc_n_out" fromLane="0" toLane="0" via=":KUC_11_0" dir="t" state="m"/>
+    <connection from=":KUC_11" to="kuc_n_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":KUC_3" to="e1" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":KUC_4" to="kuc_n_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":KUC_5" to="kuc_s_out" fromLane="0" toLane="0" via=":KUC_12_0" dir="t" state="m"/>
+    <connection from=":KUC_12" to="kuc_s_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":KUC_6" to="kuc_s_out" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":KUC_7" to="e1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":KUC_7" to="e1" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":KUC_9" to="kuc_n_out" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":KUC_N_0" to="kuc_n_in" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":KUC_S_0" to="kuc_s_in" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":MGM_0" to="mgm_s_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":MGM_1" to="e3" fromLane="0" toLane="1" via=":MGM_10_0" dir="l" state="m"/>
+    <connection from=":MGM_10" to="e3" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":MGM_2" to="mgm_n_out" fromLane="0" toLane="0" via=":MGM_11_0" dir="t" state="m"/>
+    <connection from=":MGM_11" to="mgm_n_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":MGM_3" to="e3" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":MGM_4" to="mgm_n_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":MGM_5" to="mgm_s_out" fromLane="0" toLane="0" via=":MGM_12_0" dir="t" state="m"/>
+    <connection from=":MGM_12" to="mgm_s_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":MGM_6" to="mgm_s_out" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":MGM_7" to="e3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":MGM_7" to="e3" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":MGM_9" to="mgm_n_out" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":MGM_N_0" to="mgm_n_in" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":MGM_S_0" to="mgm_s_in" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":Mulugu_0" to="mulugu_s_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Mulugu_1" to="e2" fromLane="0" toLane="1" via=":Mulugu_10_0" dir="l" state="m"/>
+    <connection from=":Mulugu_10" to="e2" fromLane="0" toLane="1" dir="l" state="M"/>
+    <connection from=":Mulugu_2" to="mulugu_n_out" fromLane="0" toLane="0" via=":Mulugu_11_0" dir="t" state="m"/>
+    <connection from=":Mulugu_11" to="mulugu_n_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":Mulugu_3" to="e2" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Mulugu_4" to="mulugu_n_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Mulugu_5" to="mulugu_s_out" fromLane="0" toLane="0" via=":Mulugu_12_0" dir="t" state="m"/>
+    <connection from=":Mulugu_12" to="mulugu_s_out" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":Mulugu_6" to="mulugu_s_out" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":Mulugu_7" to="e2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":Mulugu_7" to="e2" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":Mulugu_9" to="mulugu_n_out" fromLane="0" toLane="0" dir="l" state="M"/>
+    <connection from=":Mulugu_N_0" to="mulugu_n_in" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":Mulugu_S_0" to="mulugu_s_in" fromLane="0" toLane="0" dir="t" state="M"/>
+
+</net>

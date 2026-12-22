@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+  <node id="start" x="0" y="0" type="priority" name="Ambulance start" />
+  <node id="KUC" x="1500" y="0" type="traffic_light" name="KUC Cross Junction" />
+  <node id="Mulugu" x="5730" y="0" type="traffic_light" name="Mulugu Road X Road" />
+  <node id="MGM" x="6825" y="0" type="traffic_light" name="MGM Circle" />
+  <node id="hospital" x="7189" y="0" type="priority" name="MGM Government Hospital" />
+
+  <node id="KUC_N" x="1500" y="300" type="priority" />
+  <node id="KUC_S" x="1500" y="-300" type="priority" />
+  <node id="Mulugu_N" x="5730" y="300" type="priority" />
+  <node id="Mulugu_S" x="5730" y="-300" type="priority" />
+  <node id="MGM_N" x="6825" y="300" type="priority" />
+  <node id="MGM_S" x="6825" y="-300" type="priority" />
+</nodes>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <vType id="ambulanceType" vClass="emergency" guiShape="emergency"
+         accel="2.6" decel="4.5" sigma="0" length="7.0"
+         width="2.4" maxSpeed="16.67" color="1,1,1">
+    <param key="has.bluelight.device" value="true" />
+  </vType>
+  <vType id="trafficCar" vClass="passenger" guiShape="passenger"
+         accel="2.0" decel="4.5" sigma="0.5" length="5.0"
+         maxSpeed="13.89" color="0.2,0.5,0.9" />
+
+  <route id="ambulanceRoute" edges="e0 e1 e2 e3" />
+  <route id="trafficFromKucNorth" edges="kuc_n_in e1 e2 e3" />
+  <route id="trafficFromKucSouth" edges="kuc_s_in e1 e2 e3" />
+  <route id="trafficToMuluguSouth" edges="e0 e1 mulugu_s_out" />
+  <route id="trafficFromMuluguNorth" edges="mulugu_n_in e2 e3" />
+  <route id="trafficAcrossMgm" edges="mgm_n_in mgm_s_out" />
+
+  <vehicle id="AMB-01" type="ambulanceType" route="ambulanceRoute"
+           depart="0" departLane="0" departSpeed="10" />
+  <vehicle id="CAR-01" type="trafficCar" route="trafficFromKucNorth"
+           depart="8" departLane="0" departSpeed="max" />
+  <vehicle id="CAR-02" type="trafficCar" route="trafficToMuluguSouth"
+           depart="22" departLane="0" departSpeed="max" />
+  <vehicle id="CAR-03" type="trafficCar" route="trafficFromKucSouth"
+           depart="36" departLane="0" departSpeed="max" />
+  <vehicle id="CAR-04" type="trafficCar" route="trafficFromMuluguNorth"
+           depart="50" departLane="0" departSpeed="max" />
+  <vehicle id="CAR-05" type="trafficCar" route="trafficAcrossMgm"
+           depart="68" departLane="0" departSpeed="max" />
+</routes>

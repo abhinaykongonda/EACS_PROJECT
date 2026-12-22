@@ -1,0 +1,110 @@
+const { query } = require('../config/db');
+const { haversineSQL } = require('../utils/geo');
+
+/**
+ * Dispatches signal preemption alerts for an emergency corridor.
+ * Selects all active signals with haversine distance from origin (no radius cap),
+ * takes the 10 nearest signals PLUS any active signals with assigned police officers.
+ */
+async function sendAlertsForEmergency(emergency, io = null) {
+  const originLat = parseFloat(emergency.origin_lat);
+  const originLng = parseFloat(emergency.origin_lng);
+
+  // 1. Fetch all active signals ordered by distance from emergency origin
+  const distExpr = haversineSQL('$1', '$2', 'ts.lat', 'ts.lng');
+  const signalsResult = await query(
+    `SELECT ts.id, ts.junction_name, ts.area, ts.city, ts.lat, ts.lng, ts.assigned_cop_id,
+            u.id AS cop_id, u.name AS cop_name, u.badge_id AS cop_badge,
+            ${distExpr} AS distance_km
+     FROM traffic_signals ts
+     LEFT JOIN users u ON u.id = ts.assigned_cop_id
+     WHERE ts.is_active = TRUE
+     ORDER BY distance_km ASC`,
+    [originLat, originLng]
+  );
+
+  const allSignals = signalsResult.rows;
+  if (allSignals.length === 0) {
+    console.log('[AlertService] No active traffic signals configured.');
+    return [];
+  }
+
+  // 2. Select 10 nearest PLUS any signal with an assigned cop
+  const selectedMap = new Map();
+  // 10 nearest
+  allSignals.slice(0, 10).forEach((s) => selectedMap.set(s.id, s));
+  // Plus any signals that have assigned cops
+  allSignals.filter((s) => s.assigned_cop_id != null).forEach((s) => selectedMap.set(s.id, s));
+
+  const targetSignals = Array.from(selectedMap.values());
+  const hasAtLeastOneCop = targetSignals.some((s) => s.assigned_cop_id != null);
+
+  const createdAlerts = [];
+
+  if (hasAtLeastOneCop) {
+    for (const signal of targetSignals) {
+      const dist = parseFloat(signal.distance_km) || 1.0;
+      // eta_minutes = distance / 30 km/h * 60 minutes with 1 decimal
+      const etaMinutes = Math.round((dist / 30.0) * 60.0 * 10.0) / 10.0;
+      const copId = signal.assigned_cop_id || null;
+
+      const insResult = await query(
+        `INSERT INTO alerts (emergency_id, signal_id, cop_id, ambulance_id, status, eta_minutes)
+         VALUES ($1, $2, $3, $4, 'sent', $5)
+         RETURNING *`,
+        [emergency.id, signal.id, copId, emergency.ambulance_id, etaMinutes]
+      );
+      const alert = insResult.rows[0];
+      createdAlerts.push(alert);
+
+      const copDisplay = signal.cop_name || signal.cop_badge || 'Unassigned';
+      console.log(`[AlertService] Alert sent -> ${signal.junction_name} | Cop: ${copDisplay} | ETA: ${etaMinutes}m`);
+
+      if (copId && io) {
+        io.to(`police:${copId}`).emit('alert:new', {
+          alert_id: alert.id,
+          emergency_id: emergency.id,
+          signal_name: signal.junction_name,
+          eta_minutes: etaMinutes,
+          sent_at: alert.sent_at,
+        });
+      }
+    }
+  } else {
+    // If no target has a cop, insert one alert per active police user (max 10) on the nearest signal
+    const policeResult = await query(
+      `SELECT id, name, badge_id FROM users WHERE role = 'police' AND is_active = TRUE LIMIT 10`
+    );
+
+    const nearestSignal = targetSignals[0] || allSignals[0];
+    const dist = parseFloat(nearestSignal.distance_km) || 2.0;
+    const etaMinutes = Math.round((dist / 30.0) * 60.0 * 10.0) / 10.0;
+
+    for (const cop of policeResult.rows) {
+      const insResult = await query(
+        `INSERT INTO alerts (emergency_id, signal_id, cop_id, ambulance_id, status, eta_minutes)
+         VALUES ($1, $2, $3, $4, 'sent', $5)
+         RETURNING *`,
+        [emergency.id, nearestSignal.id, cop.id, emergency.ambulance_id, etaMinutes]
+      );
+      const alert = insResult.rows[0];
+      createdAlerts.push(alert);
+
+      console.log(`[AlertService] Alert sent -> ${nearestSignal.junction_name} | Cop: ${cop.name || cop.badge_id} | ETA: ${etaMinutes}m`);
+
+      if (io) {
+        io.to(`police:${cop.id}`).emit('alert:new', {
+          alert_id: alert.id,
+          emergency_id: emergency.id,
+          signal_name: nearestSignal.junction_name,
+          eta_minutes: etaMinutes,
+          sent_at: alert.sent_at,
+        });
+      }
+    }
+  }
+
+  return createdAlerts;
+}
+
+module.exports = { sendAlertsForEmergency };
